@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "106",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-07T06:00:19.749Z",
+  "checkedAt": "2026-12-08T06:00:19.738Z",
   "health": {
     "status": "ok",
-    "at": "2026-12-07T06:00:19.749Z"
+    "at": "2026-12-08T06:00:19.738Z"
   },
   "intent": null,
   "launched": false,
@@ -62,8 +62,8 @@
     {
       "gate": "kill_switch",
       "level": "MUST",
-      "status": "FAIL",
-      "why": "the team's self_launch switch is off"
+      "status": "PASS",
+      "why": "wired (it reads on) and its pause fixture passed on this deploy; launching still needs it on"
     },
     {
       "gate": "spend_cap",
@@ -124,8 +124,7 @@
   "mustFailing": [
     "watchdog",
     "intent",
-    "autonomy_high",
-    "kill_switch"
+    "autonomy_high"
   ],
   "receiptWarnings": [
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
@@ -134,5 +133,5 @@
     "WARNING proofs: UNKNOWN - its latest artifact's proof is not public",
     "WARNING artifact_live: UNKNOWN - no artifact link was opened (no intent.md yet, or it did not answer in time)"
   ],
-  "hash": "7e394e30f6c880606032b65debf2dbaa1f59e2fdde9f70c08a7d6edc1628050e"
+  "hash": "1da01f2e732d412b51c6cef488da28676e44dcc0ab41cec11887fc2f1b23c133"
 }
