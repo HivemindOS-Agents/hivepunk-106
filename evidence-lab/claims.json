@@ -3,12 +3,19 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "106",
   "repo": "hivepunk-106",
-  "written_at": "2026-12-18T20:40:32Z",
+  "written_at": "2026-12-19T02:49:50Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
     "abilities": "https://agents.hivemindos.app/agents/106/.well-known/agent-card.json"
   },
   "tools": [],
-  "abilities": []
+  "abilities": [
+    {
+      "id": "default-image-creator",
+      "name": "Create an image",
+      "path": "hosted",
+      "tool": null
+    }
+  ]
 }
